@@ -1,14 +1,9 @@
-Here’s a polished **README.md** draft for your blog app repo. You can directly put this into your GitHub project root as `README.md`.
-
----
-
-```markdown
 # 📖 Blog App
 
 A modern **Flutter-based Blog Application** built with clean architecture, Bloc state management, and Firebase integration.  
 Developed by **Om Pethani**.
 
----
+
 
 ## 🚀 Features
 
@@ -37,7 +32,7 @@ Developed by **Om Pethani**.
   - Clean architecture
   - Dark/Light mode support (if enabled in theme)
 
----
+
 
 ## 🛠️ Tech Stack
 
@@ -50,22 +45,17 @@ Developed by **Om Pethani**.
   - internet_connection_checker
   - isar (for advanced persistence)
 
----
-
-## 📂 Project Structure
-
-```
 
 lib/
-│── core/               # Theme, utils, constants
+│── core/ # Theme, utils, constants
 │── features/
-│   ├── auth/           # Authentication (Bloc, UI, Repository)
-│   ├── blog/           # Blog CRUD (Bloc, UI, Repository)
-│   ├── user/           # User profile & data
-│── init\_dependencies.dart
+│ ├── auth/ # Authentication (Bloc, UI, Repository)
+│ ├── blog/ # Blog CRUD (Bloc, UI, Repository)
+│ ├── user/ # User profile & data
+│── init_dependencies.dart
 │── main.dart
 
-````
+
 
 - **Clean Architecture Layers**
   - **Presentation:** UI (Flutter + Bloc)
@@ -80,68 +70,61 @@ lib/
    ```bash
    git clone https://github.com/ompethani07/blog-app.git
    cd blog-app
-````
 
-2. **Install dependencies**
+Install dependencies
 
-   ```bash
-   flutter pub get
-   ```
+flutter pub get
 
-3. **Configure Firebase**
 
-   * Create a project in [Firebase Console](https://console.firebase.google.com/)
-   * Enable **Authentication** (Email/Password)
-   * Add your Android & iOS apps
-   * Download `google-services.json` (Android) & `GoogleService-Info.plist` (iOS)
-   * Place them in:
+Configure Firebase
 
-     ```
-     android/app/google-services.json
-     ios/Runner/GoogleService-Info.plist
-     ```
+Create a project in Firebase Console
 
-4. **Generate Hive Adapters (if needed)**
+Enable Authentication (Email/Password)
 
-   ```bash
-   flutter packages pub run build_runner build
-   ```
+Add your Android & iOS apps
 
-5. **Run the app**
+Download google-services.json (Android) & GoogleService-Info.plist (iOS)
 
-   ```bash
-   flutter run
-   ```
+Place them in:
 
----
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
 
-## 📸 Screenshots (Optional)
 
-*Add some app screenshots here for a better showcase.*
+Generate Hive Adapters (if needed)
 
----
+flutter packages pub run build_runner build
 
-## 👨‍💻 Author
 
-**Om Pethani**
+Run the app
+
+flutter run
+
+📸 Screenshots (Optional)
+
+Add some app screenshots here for a better showcase.
+
+👨‍💻 Author
+
+Om Pethani
 📧 ompethani482@gmail.com
+🌐 [Your Portfolio/GitHub/LinkedIn]
 
----
-
-## ⭐ Contribution & Support
+⭐ Contribution & Support
 
 Contributions are welcome!
-If you like this project, give it a **⭐ star** on GitHub.
+If you like this project, give it a ⭐ star on GitHub.
 
----
+📜 License
 
-## 📜 License
+This project is licensed under the MIT License.
 
-This project is licensed under the **MIT License**.
-
-```
 
 ---
 
 👉 Would you like me to also create **badges (build, license, flutter version, etc.)** at the top for a more professional GitHub look?
-```
+
+
+## 📂 Project Structure
+
